@@ -1,0 +1,149 @@
+[
+  {
+    "year": 2021,
+    "cn": "张吉鹏",
+    "en": "Jipeng Zhang",
+    "destination": "浪潮",
+    "thesis": "复杂场景下行人多目标跟踪算法的研究与应用"
+  },
+  {
+    "year": 2021,
+    "cn": "王康博",
+    "en": "Kangbo Wang",
+    "destination": "极氪",
+    "thesis": "基于显式预测控制和格模型的机器人轨迹跟踪"
+  },
+  {
+    "year": 2021,
+    "cn": "王嘉明",
+    "en": "Jiaming Wang",
+    "destination": "港中深 RA",
+    "thesis": "基于格分片线性逼近的非线性卡尔曼滤波"
+  },
+  {
+    "year": 2021,
+    "cn": "苏富有",
+    "en": "Fuyou Su",
+    "destination": "航天七院",
+    "thesis": "基于智能仓库多机器人任务分配和路径规划"
+  },
+  {
+    "year": 2021,
+    "cn": "罗理焰",
+    "en": "Liyan Luo",
+    "destination": "阿里",
+    "thesis": "基于高效链接超平面核学习的稀疏表示算法与应用"
+  },
+  {
+    "year": 2021,
+    "cn": "冯凯俊",
+    "en": "Kaijun Feng",
+    "destination": "滴滴",
+    "thesis": "密集人群里基于安全强化学习的移动机器人导航算法研究"
+  },
+  {
+    "year": 2020,
+    "cn": "薛悦榕",
+    "en": "Yuerong Xue",
+    "destination": "国家电网",
+    "thesis": "基于分片线性的生成模型及其在医疗影像中的应用"
+  },
+  {
+    "year": 2020,
+    "cn": "袁子寒",
+    "en": "Zihan Yuan",
+    "destination": "百度",
+    "thesis": "基于模型预测控制的无人车典型场景避障轨迹规划研究"
+  },
+  {
+    "year": 2020,
+    "cn": "刘瑞",
+    "en": "Rui Liu",
+    "destination": "哈工大深圳实验中心",
+    "thesis": "室内环境下基于多传感器融合的多机器人协同定位"
+  },
+  {
+    "year": 2020,
+    "cn": "李鸿懿",
+    "en": "Hongyi Li",
+    "destination": "本校读博",
+    "thesis": "基于经济区间预测控制的建筑能耗优化"
+  },
+  {
+    "year": 2020,
+    "cn": "黄雅婷",
+    "en": "Yating Huang",
+    "destination": "华为",
+    "thesis": "基于格分片线性逼近的污水处理系统经济模型预测控制"
+  },
+  {
+    "year": 2019,
+    "cn": "章楷杰",
+    "en": "Kaijie Zhang",
+    "destination": "小鹏",
+    "thesis": "基于格分片线性显式预测控制的机器人轨迹跟踪"
+  },
+  {
+    "year": 2019,
+    "cn": "王锴",
+    "en": "Kai Wang",
+    "destination": "虾皮",
+    "thesis": "基于分片线性神经网络的安全学习预测控制"
+  },
+  {
+    "year": 2019,
+    "cn": "黄朝阳",
+    "en": "Chaoyang Huang",
+    "destination": "公务员",
+    "thesis": "基于分布式预测控制的多机器人协同避障"
+  },
+  {
+    "year": 2019,
+    "cn": "龚佳伟",
+    "en": "Jiawei Gong",
+    "destination": "阿里",
+    "thesis": "胶囊链接超平面网络及其在图像处理中的应用"
+  },
+  {
+    "year": 2018,
+    "cn": "王家德",
+    "en": "Jiade Wang",
+    "destination": "京东",
+    "thesis": "基于格模型的轨迹分片线性方法研究"
+  },
+  {
+    "year": 2018,
+    "cn": "舒晓",
+    "en": "Xiao Shu",
+    "destination": "公务员",
+    "thesis": "基于目标关系与场景上下文约束的目标检测算法研究"
+  },
+  {
+    "year": 2018,
+    "cn": "廖超",
+    "en": "Chao Liao",
+    "destination": "快手",
+    "thesis": "具有跨尺度信息表示的路径增强实例分割神经网络结构搜索"
+  },
+  {
+    "year": 2018,
+    "cn": "梁兴龙",
+    "en": "Xinglong Liang",
+    "destination": "荷兰癌症研究所读博",
+    "thesis": "深度链接超平面神经网络及其在建筑能耗预测中的应用"
+  },
+  {
+    "year": 2017,
+    "cn": "王懿轩",
+    "en": "Yixuan Wang",
+    "destination": "华为",
+    "thesis": "基于分片线性格模型的多层逻辑优化及模型预测控制研究"
+  },
+  {
+    "year": 2017,
+    "cn": "李振",
+    "en": "Zhen Li",
+    "destination": "华为",
+    "thesis": "基于分片线性神经网络的交通流预测"
+  }
+]

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · PWALC Lab</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;background:radial-gradient(ellipse at 95% 70%,#0f4262,transparent 58%),#050e1c;color:#fff;margin:0;min-height:100vh;display:grid;place-items:center}
+main{padding:32px;max-width:650px}
+strong,a{color:#52ebcd}
+h1{font-size:clamp(32px,6vw,56px);letter-spacing:-.04em;line-height:1.1}
+</style>
+</head>
+<body>
+<main><strong>PWALC Lab · 404</strong>
+<h1>Page not found</h1>
+<p>The page may have moved. <a href="./index.html" id="home">Visit the lab homepage</a>.</p>
+<p lang="zh-CN">页面可能已迁移。<a href="./zh-index.html" id="cn">返回实验室首页</a></p>
+</main>
+<script>
+  // Map only the known public wiki pages to fixed, same-site destinations.
+  const pages=new Map([['Main_Page','index.html'],['Team','people.html'],['Research','research.html'],['Publications','publications.html']]);
+  const legacy=location.pathname.match(/^(.*\/)public(?:\/index\.php|\/)?$/i);
+  const title=new URLSearchParams(location.search).get('title') || 'Main_Page';
+  const owner=location.hostname.endsWith('.github.io');
+  const pathPart=location.pathname.split('/').filter(Boolean);
+  const prefix=legacy?legacy[1]:owner&&pathPart.length>1?'/'+pathPart[0]+'/':'/';
+  const safePrefix='/'+prefix.replace(/^\/+/, '');
+  if(location.protocol!=='file:'){
+    document.querySelector('#home').href=safePrefix+'index.html';
+    document.querySelector('#cn').href=safePrefix+'zh-index.html';
+    if(legacy&&pages.has(title)) location.replace(safePrefix+pages.get(title));
+  }
+</script>
+</body>
+</html>

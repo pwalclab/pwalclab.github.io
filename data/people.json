@@ -1,0 +1,115 @@
+{
+  "principal": {
+    "cn": "许鋆",
+    "en": "Jun Xu",
+    "email": "xujunqgy@hit.edu.cn",
+    "homepage": "https://homepage.hit.edu.cn/xuyunhit?lang=zh",
+    "scholar": "https://scholar.google.com/citations?user=bsD6IowAAAAJ&hl=en"
+  },
+  "phd": [
+    {
+      "cn": "李鸿懿",
+      "en": "Hongyi Li",
+      "start": "2023-09",
+      "topic": [
+        "Piecewise linear decision trees and neural networks, distributed optimization and smart buildings",
+        "分片线性决策树与神经网络、分布式优化及其在智能建筑中的应用"
+      ],
+      "homepage": "https://hongyi-li-sz.github.io/"
+    },
+    {
+      "cn": "张天宇",
+      "en": "Tianyu Zhang",
+      "start": "2025-03",
+      "topic": [
+        "Control barrier functions and safety guarantees for learning-based control",
+        "控制障碍函数与学习型控制的安全性保障"
+      ]
+    }
+  ],
+  "masters": [
+    {
+      "cn": "耿欣宇",
+      "en": "Xinyu Geng",
+      "year": 2022,
+      "topic": [
+        "Capsule networks for medical image analysis",
+        "胶囊网络及其在医学图像分析中的应用"
+      ]
+    },
+    {
+      "cn": "卢泽涛",
+      "en": "Zetao Lu",
+      "year": 2022,
+      "topic": [
+        "Mobile robot navigation with control barrier functions and model predictive control",
+        "基于控制障碍函数和模型预测控制的移动机器人导航"
+      ]
+    },
+    {
+      "cn": "罗芷悦",
+      "en": "Zhiyue Luo",
+      "year": 2022,
+      "topic": [
+        "Traffic signal control with multi-agent reinforcement learning and efficient hinging hyperplanes",
+        "基于多智能体强化学习和高效链接超平面的交通信号控制"
+      ]
+    },
+    {
+      "cn": "贾皓文",
+      "en": "Haowen Jia",
+      "year": 2023,
+      "topic": [
+        "Decision-making and planning for autonomous vehicles at uncontrolled intersections",
+        "无信号交叉口多车环境下的自动驾驶决策与规划"
+      ]
+    },
+    {
+      "cn": "李昕",
+      "en": "Xin Li",
+      "year": 2023,
+      "topic": [
+        "Piecewise linear softmax and related networks for medical image analysis",
+        "分片线性 Softmax 及相关网络在医学图像分析中的应用"
+      ]
+    },
+    {
+      "cn": "徐政琪",
+      "en": "Zhengqi Xu",
+      "year": 2023,
+      "topic": [
+        "Lattice piecewise linear networks, verification and applications in medical imaging",
+        "格分片线性神经网络、网络验证及其在医学图像分析中的应用"
+      ]
+    },
+    {
+      "cn": "赵健豪",
+      "en": "Jianhao Zhao",
+      "year": 2023,
+      "topic": [
+        "Chance-constrained optimization using stochastic MPC and reinforcement learning",
+        "基于随机模型预测控制和强化学习的机会约束优化"
+      ]
+    },
+    {
+      "cn": "牟庭锴",
+      "en": "Tingkai Mu",
+      "year": 2024
+    },
+    {
+      "cn": "苏晓旋",
+      "en": "Xiaoxuan Su",
+      "year": 2024
+    },
+    {
+      "cn": "谭继阳",
+      "en": "Jiyang Tan",
+      "year": 2024
+    },
+    {
+      "cn": "赵乐森",
+      "en": "Lesen Zhao",
+      "year": 2024
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "directions": [
+    {
+      "id": "lattice",
+      "name": [
+        "Lattice neural networks",
+        "格分片仿射神经网络"
+      ],
+      "summary": [
+        "We build and train shallow and deep lattice networks from piecewise affine functions. We also study how to verify the behavior of a trained network.",
+        "我们用分片仿射函数构建和训练浅层与深层格神经网络，并研究如何验证训练后网络的行为。"
+      ],
+      "query": "lattice"
+    },
+    {
+      "id": "safety",
+      "name": [
+        "Safe reinforcement learning",
+        "安全强化学习"
+      ],
+      "summary": [
+        "We use control barrier functions to find regions where a system can stay safe. We study how a piecewise affine policy can respect these limits when it explores new actions or follows a learned strategy.",
+        "我们利用控制障碍函数构造控制不变集，并研究如何让分片仿射策略在探索新动作和利用已有经验时都满足安全约束。"
+      ],
+      "query": "safety"
+    },
+    {
+      "id": "graph",
+      "name": [
+        "Graph neural networks",
+        "分片仿射图神经网络"
+      ],
+      "summary": [
+        "We study how to reduce the cost of piecewise linear softmax (PWLSOFTMAX) and design piecewise affine attention mechanisms for deeper graph convolutional networks.",
+        "我们研究如何降低分片线性 Softmax（PWLSOFTMAX）的计算复杂度，并为更深的图卷积网络设计分片仿射注意力机制。"
+      ]
+    },
+    {
+      "id": "agents",
+      "name": [
+        "Multi-agent systems",
+        "多智能体系统"
+      ],
+      "summary": [
+        "How can robots coordinate when each sees only part of its surroundings? We study perception, localization and trajectory prediction. We use safe reinforcement learning and distributed optimization to plan joint actions for drones, autonomous vehicles and smart grids.",
+        "当每个机器人只能看到局部环境时，它们如何协作？我们研究多智能体感知、定位与轨迹预测，并用安全强化学习和分布式优化实现协同规划。应用场景涵盖无人机、自动驾驶和智能电网。"
+      ],
+      "query": "multi-agent"
+    },
+    {
+      "id": "imaging",
+      "name": [
+        "Interpretable medical imaging",
+        "可解释人工智能与医学影像"
+      ],
+      "summary": [
+        "We study automatic segmentation and graph attention models for classifying esophageal cancer images. We also investigate which features support a prediction and how to express its uncertainty.",
+        "我们研究食管癌影像的自动分割与基于图注意力网络的分类方法，分析模型的判断依据及预测结果的不确定性。"
+      ],
+      "query": "medical"
+    }
+  ],
+  "funds": [
+    {
+      "name": [
+        "National Natural Science Foundation of China",
+        "国家自然科学基金"
+      ],
+      "id": "62173113",
+      "topic": [
+        "Interpretable piecewise linear modelling and its applications in low-complexity model predictive control",
+        "可解释分片线性建模及其在低复杂度模型预测控制中的应用"
+      ]
+    },
+    {
+      "name": [
+        "Guangdong Basic and Applied Basic Research Foundation",
+        "广东省基础与应用基础研究基金"
+      ],
+      "id": "2022A1515011584",
+      "topic": [
+        "Cooperation of multi-robot based on distributed model predictive control",
+        "基于分布式模型预测控制的多机器人协作"
+      ]
+    },
+    {
+      "name": [
+        "Shenzhen Science and Technology Innovation Program",
+        "深圳市科技创新计划"
+      ],
+      "id": "GXWD20231129101652001",
+      "topic": [
+        "Economic model predictive control of large-scale smart building based on distributed piecewise linear optimization",
+        "基于分布式分片线性优化的大型智能建筑经济模型预测控制"
+      ]
+    }
+  ]
+}

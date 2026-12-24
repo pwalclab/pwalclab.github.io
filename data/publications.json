@@ -1,0 +1,596 @@
+[
+  {
+    "id": "2026-region-free-jumping-admm-an-efficient",
+    "year": 2026,
+    "title": "Region-Free Jumping ADMM: An Efficient Algorithm for Distributed MPC of Piecewise Affine Systems",
+    "authors": "H. Li, J. Xu, and H. Zhang",
+    "venue": "International Journal of Robust and Nonlinear Control, 2026",
+    "links": {
+      "DOI": "https://doi.org/10.1002/rnc.70910"
+    }
+  },
+  {
+    "id": "2026-distributed-model-predictive-control-for",
+    "year": 2026,
+    "title": "Distributed Model Predictive Control for Energy and Comfort Optimization in Large Buildings Using Piecewise Affine Approximation",
+    "authors": "H. Li, J. Xu, and J. Liu",
+    "venue": "IEEE Robotics and Automation Letters, vol. 11, no. 4, pp. 4147–4154, 2026",
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2602.05376",
+      "DOI": "https://doi.org/10.1109/LRA.2026.3665065"
+    }
+  },
+  {
+    "id": "2026-reinforcement-learning-in-pursuit-evasion",
+    "year": 2026,
+    "title": "Reinforcement Learning in Pursuit–Evasion Differential Game: Safety, Stability, and Robustness",
+    "authors": "X. Wang, H. Zhang, J. Xu, S. Wang, and M. Guay",
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems, 2026 (Early Access)",
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2507.19516",
+      "DOI": "https://doi.org/10.1109/TNNLS.2026.3710199"
+    }
+  },
+  {
+    "id": "2026-shared-trajectory-based-multi-policy",
+    "year": 2026,
+    "title": "Shared Trajectory-Based Multi-Policy Decision-Making for Socially Compliant Robot Navigation in Dense Crowds",
+    "authors": "T. Wang, Y. Cai, Y. Lou, and J. Xu",
+    "venue": "IEEE Transactions on Automation Science and Engineering, vol. 23, pp. 12925–12939, 2026",
+    "links": {}
+  },
+  {
+    "id": "2026-hinge-regression-tree-a-newton-method-for",
+    "year": 2026,
+    "title": "Hinge Regression Tree: A Newton Method for Oblique Regression Tree Splitting",
+    "authors": "H. Li, H. Lin, and J. Xu",
+    "venue": "Proceedings of the 14th International Conference on Learning Representations (ICLR 2026), Rio de Janeiro, Brazil, Apr. 23–27, 2026",
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2602.05371",
+      "OpenReview": "https://openreview.net/forum?id=3pZwJB6SX9",
+      "Code": "https://github.com/Hongyi-Li-sz/Hinge-Regression-Tree"
+    }
+  },
+  {
+    "id": "2026-testable-concept-bottlenecks-for",
+    "year": 2026,
+    "title": "Testable Concept Bottlenecks for Pretreatment pCR Prediction in Breast DCE-MRI: Faithfulness and Reliability",
+    "authors": "J. Tan, X. Liang, X. Hu, Y. Zhao, J. Xu, and T. Zhang",
+    "venue": "Medical Image Computing and Computer Assisted Intervention (MICCAI 2026), pp. 523–532, 2026",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/1039-Paper4538.html",
+      "DOI": "https://doi.org/10.1007/978-3-032-38079-1_49",
+      "Code": "https://github.com/dairoTJY/breast-mri-cbm"
+    }
+  },
+  {
+    "id": "2026-hed-gs-high-fidelity-dynamic-surgical-scene",
+    "year": 2026,
+    "title": "HED-GS: High-Fidelity Dynamic Surgical Scene Reconstruction with Hash-Grid Encoder Deformable Gaussian Splatting",
+    "authors": "J. Wang, Y. Zhu, Z. Guo, J. Xu, and F. Chen",
+    "venue": "2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, May 4–8, 2026, pp. 6466–6470",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP55912.2026.11464742"
+    }
+  },
+  {
+    "id": "2026-sfl-gs-semantic-aware-feature-learning-for",
+    "year": 2026,
+    "title": "SFL-GS: Semantic-Aware Feature Learning for 3D Gaussian Splatting",
+    "authors": "Z. Guo, Y. Zhu, J. Wang, J. Xu, and F. Chen",
+    "venue": "2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, May 4–8, 2026",
+    "links": {}
+  },
+  {
+    "id": "2026-set-relaxed-disturbance-resistant-high-order",
+    "year": 2026,
+    "title": "Set-Relaxed Disturbance-Resistant High-Order Control Barrier Functions with Reduced Conservativeness",
+    "authors": "T. Zhang, J. Xu, J. Ma, and J. Li",
+    "venue": "Proceedings of the 23rd IFAC World Congress, Busan, Republic of Korea, Aug. 23–28, 2026 (in press)",
+    "links": {}
+  },
+  {
+    "id": "2025-interpretable-multi-agent-reinforcement",
+    "year": 2025,
+    "title": "Interpretable Multi-Agent Reinforcement Learning for Traffic Signal Control: Influence Mechanism and Piecewise Linear Approximation",
+    "authors": "Z. Luo, H. Li, J. Xu, and F. Chen",
+    "venue": "IEEE Transactions on Automation Science and Engineering, vol. 22, pp. 22371-22383, 2025",
+    "links": {}
+  },
+  {
+    "id": "2025-priority-based-energy-allocation-in",
+    "year": 2025,
+    "title": "Priority-Based Energy Allocation in Buildings Through Distributed Model Predictive Control",
+    "authors": "H. Li, J. Xu, and Q. Zhao",
+    "venue": "IEEE Transactions on Automation Science and Engineering, vol. 22, pp. 7516-7529, 2025",
+    "links": {}
+  },
+  {
+    "id": "2025-error-free-approximation-of-explicit-linear",
+    "year": 2025,
+    "title": "Error-free approximation of explicit linear MPC through lattice piecewise affine expression",
+    "authors": "J. Xu, Y. Lou, B. De Schutter and Z. Xiong",
+    "venue": "IEEE Transactions on Automatic Control, vol. 70, no. 3, pp. 1745-1760, 2025",
+    "links": {}
+  },
+  {
+    "id": "2025-parsecaps-an-interpretable-parsing-capsule",
+    "year": 2025,
+    "title": "ParseCaps: An Interpretable Parsing Capsule Network for Medical Image Diagnosis",
+    "authors": "X. Geng, J. Wang, X. Huang, F. Chen, and J. Xu",
+    "venue": "in Proc. AAAI Conf. Artif. Intell. (AAAI), vol. 39, no. 3, pp. 3122–3130, 2025",
+    "links": {
+      "DOI": "https://doi.org/10.1609/AAAI.V39I3.32321"
+    }
+  },
+  {
+    "id": "2025-enhancing-safety-in-model-based",
+    "year": 2025,
+    "title": "Enhancing Safety in Model-Based Reinforcement Learning With High-Order Control Barrier Functions",
+    "authors": "T. Zhang, J. Xu and H. Zhang",
+    "venue": "International Journal of Robust and Nonlinear Control, 2025, early access",
+    "links": {
+      "DOI": "https://doi.org/10.1002/rnc.7888"
+    }
+  },
+  {
+    "id": "2025-hierarchical-disturbance-resistance-clf-cbf",
+    "year": 2025,
+    "title": "Hierarchical Disturbance-Resistance CLF-CBF-QP Framework Under Parameter Uncertainties and External Disturbances",
+    "authors": "T. Zhang, J. Xu, and J. Ma",
+    "venue": "2025 44th Chinese Control Conference (CCC), 2025",
+    "links": {}
+  },
+  {
+    "id": "2025-probabilistically-recursively-feasible",
+    "year": 2025,
+    "title": "Probabilistically Recursively Feasible Stochastic MPC with Low Conservatism under Unbounded Disturbance",
+    "authors": "J. Zhao and J. Xu",
+    "venue": "2025 40th Youth Academic Annual Conference of Chinese Association of Automation (YAC), pp. 1857-1862, 2025",
+    "links": {}
+  },
+  {
+    "id": "2025-lattice-piecewise-affine-approximation-of",
+    "year": 2025,
+    "title": "Lattice piecewise affine approximation of explicit model predictive control and its application in satellite attitude control",
+    "authors": "Z. Xu, J. Xu, A.-G. Wu, and S. Wang",
+    "venue": "IFAC-PapersOnLine, vol. 59, pp. 73-78, 2025",
+    "links": {}
+  },
+  {
+    "id": "2024-orthcaps-an-orthogonal-capsnet-with-sparse",
+    "year": 2024,
+    "title": "OrthCaps: An Orthogonal CapsNet with Sparse Attention Routing and Pruning",
+    "authors": "X. Geng, J. Wang, J. Gong, Y. Xue, J. Xu, F. Chen, and X. Huang",
+    "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Seattle, WA, USA, 2024, pp. 6037-6046",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CVPR52733.2024.00577"
+    }
+  },
+  {
+    "id": "2024-economic-model-predictive-control-in",
+    "year": 2024,
+    "title": "Economic Model Predictive Control in Buildings Based on Piecewise Linear Approximation of Predicted Mean Vote Index",
+    "authors": "H. Li, J. Xu, Q. Zhao, and S. Wang",
+    "venue": "IEEE Transactions on Automation Science and Engineering, vol. 21, no. 3, pp. 3384–3395, 2024",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TASE.2023.3279278"
+    }
+  },
+  {
+    "id": "2024-robot-safe-planning-in-dynamic-environments",
+    "year": 2024,
+    "title": "Robot Safe Planning In Dynamic Environments Based On MPC Using Control Barrier Function",
+    "authors": "Z. Lu, K. Feng, and J. Xu",
+    "venue": "presented at the 2024 China Automation Congress (CAC), Qingdao, China, accepted",
+    "links": {}
+  },
+  {
+    "id": "2023-a-safety-filter-for-realizing-safe-robot",
+    "year": 2023,
+    "title": "A Safety Filter for Realizing Safe Robot Navigation in Crowds",
+    "authors": "K. Feng, Z. Lu, J. Xu, H. Chen, and Y. Lou",
+    "venue": "in 2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Detroit, MI, USA: IEEE, Oct. 2023, pp. 9729–9736",
+    "links": {
+      "DOI": "https://doi.org/10.1109/IROS55552.2023.10342054"
+    }
+  },
+  {
+    "id": "2023-lattice-piecewise-affine-approximation-of",
+    "year": 2023,
+    "title": "Lattice piecewise affine approximation of explicit nonlinear model predictive control with application to trajectory tracking of mobile robot",
+    "authors": "K. Wang, Z. Xu, K. Zhang, Y. Huang, and J. Xu",
+    "venue": "IET Control Theory & Appl, vol. 18, no. 2, pp. 149–159, Sep. 2023",
+    "links": {
+      "DOI": "https://doi.org/10.1049/cth2.12553"
+    }
+  },
+  {
+    "id": "2023-building-energy-allocation-using-distributed",
+    "year": 2023,
+    "title": "Building Energy Allocation Using Distributed Model Predictive Control",
+    "authors": "H. Li and J. Xu",
+    "venue": "in 2023 2nd Conference on Fully Actuated System Theory and Applications (CFASTA), Jul. 2023, pp. 166–171",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CFASTA57821.2023.10243279"
+    }
+  },
+  {
+    "id": "2023-image-text-retrieval-with-cross-modal",
+    "year": 2023,
+    "title": "Image-Text Retrieval With Cross-Modal Semantic Importance Consistency",
+    "authors": "Z. Liu, F. Chen, J. Xu, W. Pei, and G. Lu",
+    "venue": "IEEE Trans. Circuits Syst. Video Technol., vol. 33, no. 5, pp. 2465–2476, May 2023",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TCSVT.2022.3220297"
+    }
+  },
+  {
+    "id": "2023-economic-model-predictive-control-based-on",
+    "year": 2023,
+    "title": "Economic model predictive control based on lattice trajectory piecewise linear model for wastewater treatment plants",
+    "authors": "Y. Huang, J. Xu, J. Liu, and Y. Lou",
+    "venue": "Journal of Process Control, vol. 124, pp. 142–151, Apr. 2023",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.jprocont.2023.02.013"
+    }
+  },
+  {
+    "id": "2023-cooperative-traffic-signal-control-based-on",
+    "year": 2023,
+    "title": "Cooperative Traffic Signal Control based on Biased ReLU Neural Network Approximation",
+    "authors": "Z. Luo, J. Xu, and F. Chen",
+    "venue": "IFAC-PapersOnLine, vol. 56, no. 2, pp. 5488–5493, 2023",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.ifacol.2023.10.205"
+    }
+  },
+  {
+    "id": "2023-nonlinear-filtering-based-on-lattice",
+    "year": 2023,
+    "title": "Nonlinear filtering based on lattice trajectory piecewise linear approximation with application to a wastewater treatment plant",
+    "authors": "J. Wang, J. Xu, and J. Liu",
+    "venue": "in 2023 IEEE 2nd Industrial Electronics Society Annual On-Line Conference (ONCON), Virtual Conference, Dec. 8–10, 2023, pp. 1–6",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ONCON60463.2023.10430759"
+    }
+  },
+  {
+    "id": "2022-multi-robot-cooperative-obstacle-avoidance",
+    "year": 2022,
+    "title": "Multi-robot Cooperative Obstacle Avoidance Based on Improved Artificial Potential Field Method",
+    "authors": "F. Su, C. Huang, and J. Xu",
+    "venue": "presented at the 2022 China Automation Congress (CAC), Xiamen, China: IEEE, Nov. 2022, pp. 6098–6103",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CAC57257.2022.10055135"
+    }
+  },
+  {
+    "id": "2022-support-vector-machine-based-on-orthogonal",
+    "year": 2022,
+    "title": "Support Vector Machine Based on Orthogonal Efficient Hinging Hyperplanes Neural Network",
+    "authors": "L. Luo, L. Tan, Y. Xue, and J. Xu",
+    "venue": "presented at the 2022 China Automation Congress (CAC), Xiamen, China: IEEE, Nov. 2022, pp. 6841–6846",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CAC57257.2022.10055915"
+    }
+  },
+  {
+    "id": "2022-toward-deep-adaptive-hinging",
+    "year": 2022,
+    "title": "Toward Deep Adaptive Hinging Hyperplanes",
+    "authors": "Q. Tao, J. Xu, Z. Li, N. Xie, S. Wang, X. Li, and J. A. K. Suykens",
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems, vol. 33, no. 11, pp. 6373–6387, Nov. 2022",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TNNLS.2021.3079113"
+    }
+  },
+  {
+    "id": "2022-short-term-traffic-flow-prediction-based-on",
+    "year": 2022,
+    "title": "Short-Term Traffic Flow Prediction Based on the Efficient Hinging Hyperplanes Neural Network",
+    "authors": "Q. Tao, Z. Li, J. Xu, S. Lin, B. De Schutter, and J. A. K. Suykens",
+    "venue": "IEEE Trans. Intell. Transport. Syst., vol. 23, no. 9, pp. 15616–15628, Sep. 2022",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TITS.2022.3142728"
+    }
+  },
+  {
+    "id": "2022-multi-sensor-fusion-based-indoor-mobile",
+    "year": 2022,
+    "title": "Multi-sensor Fusion Based Indoor Mobile Robot Localization",
+    "authors": "R. Liu, J. Xu, Y. Lou, and H. Chen",
+    "venue": "presented at the 2022 IEEE 18th International Conference on Automation Science and Engineering (CASE), Mexico City, Mexico: IEEE, Aug. 2022, pp. 22–27",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CASE49997.2022.9926435"
+    }
+  },
+  {
+    "id": "2022-overtaking-trajectory-planning-based-on",
+    "year": 2022,
+    "title": "Overtaking Trajectory Planning Based on Model Predictive Control",
+    "authors": "Z. Yuan and J. Xu",
+    "venue": "in International Conference on Intelligent Robotics and Applications. Cham: Springer International Publishing, 2022, pp. 553–563",
+    "links": {
+      "DOI": "https://doi.org/10.1007/978-3-031-13835-5_50"
+    }
+  },
+  {
+    "id": "2021-lattice-piecewise-affine-approximation-of",
+    "year": 2021,
+    "title": "Lattice piecewise affine approximation of explicit linear model predictive control",
+    "authors": "J. Xu",
+    "venue": "presented at the 2021 60th IEEE Conference on Decision and Control (CDC), Austin, TX, USA: IEEE, Dec. 2021, pp. 2545–2550",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CDC45484.2021.9683051"
+    }
+  },
+  {
+    "id": "2021-dynamic-motion-planning-for-driverless",
+    "year": 2021,
+    "title": "Dynamic Motion Planning for Driverless Vehicles via Decentralized Model Predictive Control",
+    "authors": "C. Huang, R. Liu, and J. Xu",
+    "venue": "presented at the 2021 27th International Conference on Mechatronics and Machine Vision in Practice (M2VIP), Shanghai, China: IEEE, Nov. 2021, pp. 594–599",
+    "links": {
+      "DOI": "https://doi.org/10.1109/M2VIP49856.2021.9665064"
+    }
+  },
+  {
+    "id": "2021-building-energy-optimization-based-on-biased",
+    "year": 2021,
+    "title": "Building Energy Optimization Based on Biased ReLU Neural Network",
+    "authors": "H. Li, X. Liang, and J. Xu",
+    "venue": "presented at the 2021 40th Chinese Control Conference (CCC), Shanghai, China: IEEE, Jul. 2021, pp. 5933–5938",
+    "links": {
+      "DOI": "https://doi.org/10.23919/CCC52363.2021.9549947"
+    }
+  },
+  {
+    "id": "2021-lattice-trajectory-piecewise-linear-method",
+    "year": 2021,
+    "title": "Lattice Trajectory Piecewise Linear Method for the Simulation of Diode Circuits",
+    "authors": "J. Wang, J. Xu, and S. Wang",
+    "venue": "IEEE Trans. Circuits Syst. I, vol. 68, no. 5, pp. 2069–2081, May 2021",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TCSI.2021.3059090"
+    }
+  },
+  {
+    "id": "2021-learning-with-continuous-piecewise-linear",
+    "year": 2021,
+    "title": "Learning with continuous piecewise linear decision trees",
+    "authors": "Q. Tao, Z. Li, J. Xu, N. Xie, S. Wang, and J. A. K. Suykens",
+    "venue": "Expert Systems with Applications, vol. 168, p. 114214, Apr. 2021",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.eswa.2020.114214"
+    }
+  },
+  {
+    "id": "2021-biased-relu-neural",
+    "year": 2021,
+    "title": "Biased ReLU neural networks",
+    "authors": "X. Liang and J. Xu",
+    "venue": "Neurocomputing, vol. 423, pp. 71–79, Jan. 2021",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.neucom.2020.09.050"
+    }
+  },
+  {
+    "id": "2021-univariate-relu-neural-network-and-its",
+    "year": 2021,
+    "title": "Univariate ReLU Neural Network and Its Application in Nonlinear System Identification",
+    "authors": "X. Liang and J. Xu",
+    "venue": "in Proceedings of 2020 Chinese Intelligent Systems Conference: Volume I. Springer Singapore, 2021: 679-687",
+    "links": {
+      "DOI": "https://doi.org/10.1007/978-981-15-8450-3_71"
+    }
+  },
+  {
+    "id": "2020-capsule-networks-based-on-cross",
+    "year": 2020,
+    "title": "Capsule Networks based on Cross Product",
+    "authors": "J. Gong and J. Xu",
+    "venue": "in 2020 Chinese Automation Congress (CAC), Shanghai, China: IEEE, Nov. 2020, pp. 3364–3368",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CAC51589.2020.9326777"
+    }
+  },
+  {
+    "id": "2020-batch-to-batch-optimal-control-based-on",
+    "year": 2020,
+    "title": "Batch to batch optimal control based on multiinput multioutput adaptive hinging hyperplanes prediction and Kalman filter correction",
+    "authors": "X. Luo, J. Xu, M. Zhang, and J. Liu",
+    "venue": "Optim Control Appl Meth, vol. 41, no. 6, pp. 2048–2061, Nov. 2020",
+    "links": {
+      "DOI": "https://doi.org/10.1002/oca.2646"
+    }
+  },
+  {
+    "id": "2020-efficient-hinging-hyperplanes-neural-network",
+    "year": 2020,
+    "title": "Efficient hinging hyperplanes neural network and its application in nonlinear system identification",
+    "authors": "J. Xu, Q. Tao, Z. Li, X. Xi, J. A. K. Suykens, and S. Wang",
+    "venue": "Automatica, vol. 116, p. 108906, Jun. 2020",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.automatica.2020.108906"
+    }
+  },
+  {
+    "id": "2019-lattice-piecewise-affine-representations-on",
+    "year": 2019,
+    "title": "Lattice piecewise affine representations on convex projection regions",
+    "authors": "J. Xu and S. Wang",
+    "venue": "in 2019 IEEE 58th Conference on Decision and Control (CDC), Nice, France: IEEE, Dec. 2019, pp. 7240–7245",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CDC40024.2019.9030119"
+    }
+  },
+  {
+    "id": "2019-multilevel-lattice-piecewise-linear",
+    "year": 2019,
+    "title": "Multilevel Lattice Piecewise Linear Representation and Its Application in Explicit Predictive Control",
+    "authors": "Y. Wang, Z. Li, J. Xu, and J. Li",
+    "venue": "2019 12th Asian Control Conference (ASCC). IEEE, 2019: 1066-1071",
+    "links": {}
+  },
+  {
+    "id": "2016-irredundant-lattice-representations-of",
+    "year": 2016,
+    "title": "Irredundant lattice representations of continuous piecewise affine functions",
+    "authors": "J. Xu, T. J. J. Van Den Boom, B. De Schutter, and S. Wang",
+    "venue": "Automatica, vol. 70, pp. 109–120, Aug. 2016",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.automatica.2016.03.018"
+    }
+  },
+  {
+    "id": "2016-minimal-conjunctive-normal-expression-of",
+    "year": 2016,
+    "title": "Minimal Conjunctive Normal Expression of Continuous Piecewise Affine Functions",
+    "authors": "J. Xu, T. J. J. Van Den Boom, B. De Schutter, and X.-L. Luo",
+    "venue": "IEEE Trans. Automat. Contr., vol. 61, no. 5, pp. 1340–1345, May 2016",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TAC.2015.2465212"
+    }
+  },
+  {
+    "id": "2014-irredundant-lattice-piecewise-affine",
+    "year": 2014,
+    "title": "Irredundant lattice piecewise affine representations and their applications in explicit model predictive control",
+    "authors": "J. Xu, T. J. J. Van Den Boom, and B. De Schutter",
+    "venue": "in 53rd IEEE Conference on Decision and Control, Los Angeles, CA, USA: IEEE, Dec. 2014, pp. 4416–4421",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CDC.2014.7040078"
+    }
+  },
+  {
+    "id": "2014-optimization-based-on-adaptive-hinging",
+    "year": 2014,
+    "title": "Optimization based on adaptive hinging hyperplanes and genetic algorithm",
+    "authors": "J. Xu, X. Xi, and S. Wang",
+    "venue": "in 2014 IEEE Congress on Evolutionary Computation (CEC), Beijing, China: IEEE, Jul. 2014, pp. 2040–2046",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CEC.2014.6900479"
+    }
+  },
+  {
+    "id": "2012-model-predictive-control-based-on-adaptive",
+    "year": 2012,
+    "title": "Model predictive control based on adaptive hinging hyperplanes model",
+    "authors": "J. Xu, X. Huang, X. Mu, and S. Wang",
+    "venue": "Journal of Process Control, vol. 22, no. 10, pp. 1821–1831, Dec. 2012",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.jprocont.2012.10.007"
+    }
+  },
+  {
+    "id": "2012-minimization-of-the-k-th-maximum-and-its",
+    "year": 2012,
+    "title": "Minimization of the k -th maximum and its application on LMS regression and VaR optimization",
+    "authors": "X. Huang, J. Xu, S. Wang, and C. Xu",
+    "venue": "Journal of the Operational Research Society, vol. 63, no. 11, pp. 1479–1491, Nov. 2012",
+    "links": {
+      "DOI": "https://doi.org/10.1057/jors.2011.163"
+    }
+  },
+  {
+    "id": "2012-exact-penalty-and-optimality-condition-for",
+    "year": 2012,
+    "title": "Exact Penalty and Optimality Condition for Nonseparable Continuous Piecewise Linear Programming",
+    "authors": "X. Huang, J. Xu, and S. Wang",
+    "venue": "J Optim Theory Appl, vol. 155, no. 1, pp. 145–164, Oct. 2012",
+    "links": {
+      "DOI": "https://doi.org/10.1007/s10957-012-0032-7"
+    }
+  },
+  {
+    "id": "2012-nonlinear-system-identification-with",
+    "year": 2012,
+    "title": "Nonlinear system identification with continuous piecewise linear neural network",
+    "authors": "X. Huang, J. Xu, and S. Wang",
+    "venue": "Neurocomputing, vol. 77, no. 1, pp. 167–177, Feb. 2012",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.neucom.2011.09.001"
+    }
+  },
+  {
+    "id": "2011-parameters-estimation-of-hinging-hyperplanes",
+    "year": 2011,
+    "title": "Parameters estimation of hinging hyperplanes using median squared error criterion",
+    "authors": "X. Huang, J. Xu, and S. Wang",
+    "venue": "Int. J. Control Autom. Syst., vol. 9, no. 4, pp. 627–635, Aug. 2011",
+    "links": {
+      "DOI": "https://doi.org/10.1007/s12555-011-0402-1"
+    }
+  },
+  {
+    "id": "2011-local-optimality-for-hinging-hyperplanes",
+    "year": 2011,
+    "title": "Local optimality for hinging hyperplanes-based model predictive control",
+    "authors": "J. Xu, X. Huang, and S. Wang",
+    "venue": "IFAC Proceedings Volumes, vol. 44, no. 1, pp. 5519–5524, Jan. 2011",
+    "links": {
+      "DOI": "https://doi.org/10.3182/20110828-6-IT-1002.03286"
+    }
+  },
+  {
+    "id": "2010-operation-optimization-for-centrifugal",
+    "year": 2010,
+    "title": "Operation optimization for centrifugal chiller plants using continuous piecewise linear programming",
+    "authors": "X. Huang, J. Xu, and S. Wang",
+    "venue": "in 2010 IEEE International Conference on Systems, Man and Cybernetics, Istanbul, Turkey: IEEE, Oct. 2010, pp. 1121–1126",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICSMC.2010.5642350"
+    }
+  },
+  {
+    "id": "2010-identification-algorithm-for-standard",
+    "year": 2010,
+    "title": "Identification algorithm for standard continuous piecewise linear neural network",
+    "authors": "Xiaolin Huang, Jun Xu, and Shuning Wang",
+    "venue": "in Proceedings of the 2010 American Control Conference, Baltimore, MD: IEEE, Jun. 2010, pp. 4931–4936",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ACC.2010.5530927"
+    }
+  },
+  {
+    "id": "2010-stability-analysis-of-planar-continuous",
+    "year": 2010,
+    "title": "Stability analysis of planar continuous piecewise linear systems",
+    "authors": "Jun Xu, Xiaolin Huang, and Shuning Wang",
+    "venue": "in Proceedings of the 2010 American Control Conference, Baltimore, MD: IEEE, Jun. 2010, pp. 2505–2510",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ACC.2010.5530702"
+    }
+  },
+  {
+    "id": "2009-nonlinear-model-predictive-control-using",
+    "year": 2009,
+    "title": "Nonlinear model predictive control using adaptive hinging hyperplanes model",
+    "authors": "J. Xu, X. Huang, and S. Wang",
+    "venue": "in Proceedings of the 48h IEEE Conference on Decision and Control (CDC) held jointly with 2009 28th Chinese Control Conference, Shanghai, China: IEEE, Dec. 2009, pp. 2598–2603",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CDC.2009.5400027"
+    }
+  },
+  {
+    "id": "2009-adaptive-hinging-hyperplanes-and-its",
+    "year": 2009,
+    "title": "Adaptive hinging hyperplanes and its applications in dynamic system identification",
+    "authors": "J. Xu, X. Huang, and S. Wang",
+    "venue": "Automatica, vol. 45, no. 10, pp. 2325–2332, Oct. 2009",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.automatica.2009.06.013"
+    }
+  },
+  {
+    "id": "2008-adaptive-hinging",
+    "year": 2008,
+    "title": "Adaptive Hinging Hyperplanes",
+    "authors": "J. Xu, X. Huang, and S. Wang",
+    "venue": "IFAC Proceedings Volumes, vol. 41, no. 2, pp. 4036–4041, 2008",
+    "links": {
+      "DOI": "https://doi.org/10.3182/20080706-5-KR-1001.00679"
+    }
+  }
+]
